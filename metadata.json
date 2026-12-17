@@ -1,0 +1,8 @@
+{
+  "name": "فقہِ آسان — ۳۰۴ ابواب سوال و جواب",
+  "description": "بغیر حوالہ، حدیث، حاشیہ اور مشکل الفاظ کے ۳۰۴ اسلامی موضوعات پر آسان اردو سوال و جواب",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

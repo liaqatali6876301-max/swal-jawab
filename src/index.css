@@ -1,0 +1,47 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: "Noto Nastaliq Urdu", "Noto Naskh Arabic", serif;
+    --font-prose: "Noto Naskh Arabic", "IBM Plex Sans Arabic", serif;
+    --font-ui: "IBM Plex Sans Arabic", system-ui, sans-serif;
+  }
+
+  html {
+    font-family: var(--font-ui);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-ui);
+  }
+}
+
+.font-display-urdu {
+  font-family: var(--font-display);
+  line-height: 2.15;
+}
+
+.font-prose-urdu {
+  font-family: var(--font-prose);
+  line-height: 2.05;
+}
+
+.font-ui-urdu {
+  font-family: var(--font-ui);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}
